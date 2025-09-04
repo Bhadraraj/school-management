@@ -1,5 +1,5 @@
 1:HL["/school-management/_next/static/css/2fbd6c42d8b13684.css","style"]
-0:["xOvKVd9m9X_KJwVWOzmaE",[[["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],"$L2",[[["$","link","0",{"rel":"stylesheet","href":"/school-management/_next/static/css/2fbd6c42d8b13684.css","precedence":"next"}]],"$L3"]]]]
+0:["Jh81DfAnsSZFA97z0r5rV",[[["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],"$L2",[[["$","link","0",{"rel":"stylesheet","href":"/school-management/_next/static/css/2fbd6c42d8b13684.css","precedence":"next"}]],"$L3"]]]]
 4:I{"id":65396,"chunks":["185:static/chunks/app/layout-ee9a965674cc036b.js"],"name":"","async":false}
 5:I{"id":81443,"chunks":["272:static/chunks/webpack-c63f4d64b1218b4d.js","971:static/chunks/fd9d1056-0824a18c25b33a01.js","864:static/chunks/864-5358595a00764832.js"],"name":"","async":false}
 6:I{"id":18639,"chunks":["272:static/chunks/webpack-c63f4d64b1218b4d.js","971:static/chunks/fd9d1056-0824a18c25b33a01.js","864:static/chunks/864-5358595a00764832.js"],"name":"","async":false}
